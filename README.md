@@ -1,4 +1,4 @@
-# hackaton-infra-hack
+# hackinfrafuturo-practice
 
 Este repositorio es un **campo de práctica**. No tiene código importante: sirve para que aprendas, paso a paso, la forma en que vamos a trabajar juntos en el hackathon.
 
@@ -83,8 +83,8 @@ gh auth status
 Esto descarga el proyecto a tu computadora:
 
 ```
-gh repo clone <usuario-del-dueño>/hackaton-infra-hack
-cd hackaton-infra-hack
+gh repo clone nulfeis/hackinfrafuturo-practice
+cd hackinfrafuturo-practice
 ```
 
 (Tu compañero te dirá cuál es el usuario correcto.)
