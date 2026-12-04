@@ -14,6 +14,37 @@ Al terminar, habrás hecho esto:
 
 ---
 
+## Entorno de desarrollo
+
+Requisitos: Git y Docker (con Docker Compose).
+
+> **Windows:** clona el repo **dentro de WSL** (por ejemplo en `~/proyectos`), no en `/mnt/c/...`. Si no, la recarga automática falla o va muy lenta.
+
+```
+docker compose up
+```
+
+| Servicio | Dirección |
+|---|---|
+| Frontend (React + Vite) | <http://localhost:5173> |
+| Backend (FastAPI) | <http://localhost:8000/docs> |
+| Postgres | `localhost:5432` (usuario, clave y base: `app`) |
+
+El código de `backend/` y `frontend/` se recarga solo al guardar. Desde el frontend, el backend se llama con `/api/...`.
+
+| Quiero... | Comando |
+|---|---|
+| Correr los tests del backend | `docker compose exec backend uv run pytest` |
+| Agregar un paquete de Python | `docker compose exec backend uv add <paquete>` |
+| Agregar un paquete del front | `docker compose exec frontend pnpm add <paquete>` |
+| Aplicar dependencias tras un `git pull` | `docker compose up --build` |
+| Apagar | `docker compose down` |
+| Apagar y **borrar la base de datos** | `docker compose down -v` |
+
+Usa siempre `uv` y `pnpm` (no `pip` ni `npm`). Para cambiar puertos o credenciales, copia `.env.example` a `.env`.
+
+---
+
 ## Glosario rápido
 
 | Palabra | Qué significa en simple |

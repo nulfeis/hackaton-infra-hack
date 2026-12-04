@@ -1,0 +1,20 @@
+[project]
+name = "backend"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "fastapi[standard]>=0.165.1",
+    "psycopg[binary]>=3.3.9",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv]
+# FastAPI 0.165.1 falla con opentelemetry 1.46 (get_logger cambió de firma)
+constraint-dependencies = ["opentelemetry-api<1.46", "opentelemetry-sdk<1.46"]
