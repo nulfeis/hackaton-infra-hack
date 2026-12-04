@@ -163,3 +163,4 @@ Inténtalo a propósito (¡es parte de la práctica!). GitHub lo va a **rechazar
 Agrega tu línea aquí abajo 👇
 
 - *(tu compañero)*: Repo creado, ¡bienvenido!
+- DaierLK: ¡Ya configuré Git y GitHub y estoy listo para el hackathon!
