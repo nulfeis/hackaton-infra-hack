@@ -12,7 +12,8 @@ function App() {
 
   return (
     <main>
-      <h1>Entorno de desarrollo</h1>
+      <h1>¡Hola Mundo!</h1>
+      <h2>Entorno de desarrollo</h2>
       <p>Estado: {status}</p>
     </main>
   )
