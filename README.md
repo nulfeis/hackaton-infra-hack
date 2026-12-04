@@ -164,3 +164,4 @@ Agrega tu línea aquí abajo 👇
 
 - *(tu compañero)*: Repo creado, ¡bienvenido!
 - DaierLK: ¡Ya configuré Git y GitHub y estoy listo para el hackathon!
+- nulfeis: ¡Listo para el hackathon!
