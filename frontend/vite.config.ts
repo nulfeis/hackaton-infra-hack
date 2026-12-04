@@ -8,6 +8,9 @@ export default defineConfig({
     host: true,
     port: 5173,
     strictPort: true,
+    // Con el repo en una carpeta de Windows los cambios no llegan al contenedor
+    // como eventos; WATCH_POLLING=true hace que Vite revise los archivos cada cierto tiempo
+    watch: { usePolling: process.env.WATCH_POLLING === 'true' },
     proxy: {
       '/api': {
         // "backend" es el nombre del servicio en compose.yaml

@@ -20,6 +20,7 @@ services:
     build: ./backend
     environment:
       DATABASE_URL: postgresql://${POSTGRES_USER:-app}:${POSTGRES_PASSWORD:-app}@db:5432/${POSTGRES_DB:-app}
+      WATCHFILES_FORCE_POLLING: ${WATCH_POLLING:-false}
     ports:
       - "127.0.0.1:${BACKEND_PORT:-8000}:8000"
     volumes:
@@ -35,6 +36,8 @@ services:
 
   frontend:
     build: ./frontend
+    environment:
+      WATCH_POLLING: ${WATCH_POLLING:-false}
     ports:
       - "127.0.0.1:${FRONTEND_PORT:-5173}:5173"
     volumes:

@@ -19,6 +19,7 @@ Al terminar, habrás hecho esto:
 Requisitos: Git y Docker (con Docker Compose).
 
 > **Windows:** clona el repo **dentro de WSL** (por ejemplo en `~/proyectos`), no en `/mnt/c/...`. Si no, la recarga automática falla o va muy lenta.
+> Si igual trabajas desde una carpeta de Windows, crea un `.env` (copia de `.env.example`) con `WATCH_POLLING=true` y vuelve a correr `docker compose up`.
 
 ```
 docker compose up
